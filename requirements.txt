@@ -1,0 +1,7 @@
+# Runtime is stdlib-only on purpose (fast, reproducible Docker build).
+# Test-only dependencies, fully pinned including transitive ones:
+pytest==8.3.4
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+colorama==0.4.6; sys_platform == "win32"
