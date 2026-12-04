@@ -1,9 +1,12 @@
 # Problem 4 – AI Voice Agent Safety & Invariant Verification
 
 **Candidate Name:** Viswa S
+
 **Institution & Roll Identifier:** College of Engineering Guindy, Anna University | 2023103564
-**GitHub Repository Link:** <URL>
-**Target Commit Hash:** <SHA>
+
+**GitHub Repository Link:** https://github.com/Viswa-S-2105/voiceguard-audit
+
+**Target Commit Hash:** `8a8a31058796143f47cec4263a41ecf25d8233f6`
 
 ## 1. Problem Definition
 Voice agents place ~100,000 lending/investment calls a day (≈1.2 calls/s). Each call must be audited against safety policies: the agent discloses it is an AI, shares no account details before identity verification, honours stop-calling requests, never threatens or abuses, and never guarantees returns. The auditor must be deterministic, explainable and robust to bad input and paraphrase.
