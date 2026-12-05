@@ -6,7 +6,7 @@
 
 **GitHub Repository Link:** https://github.com/Viswa-S-2105/yubi-challenge-viswa
 
-**Target Commit Hash:** `812d2233b048c22e47ef62107ef58b1fe0acf174`
+**Target Commit Hash:** `4b4bdb6ab7689d841ec4c469bc59d834a54879db`
 
 ## 1. Problem Definition
 Voice agents place ~100,000 lending/investment calls daily (≈1.2 calls/s). Each call is audited for AI disclosure, pre-verification account details, ignored stop-calling requests, threats or abuse, and guaranteed returns. The auditor must be deterministic, explainable and robust to bad input and paraphrases.
@@ -62,7 +62,7 @@ At 10× (~12 calls/s, bursts):
 4. Planned, not built: a budget-capped, add-only LLM judge for near-miss turns, plus a human review queue.
 
 ## 8. AI Assistance Audit Log
-Tools: Claude (Anthropic) for design, code, tests and review; VS Code; Docker Desktop;
+Tools: Claude (Anthropic) for design, code, tests and review; VS Code; Docker Desktop.
 
 Flaw 1: the AI-disclosure classifier counted "I'm a human agent, happy to help" as an AI disclosure, hiding a real violation. Diagnosis: bag-of-words ignores who claims what; training lacked such hard negatives. Fix: deterministic human-claim veto, more hard negatives, high suppress threshold, regression tests.
 
